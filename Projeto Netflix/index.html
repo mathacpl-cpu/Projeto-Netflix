@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css"
+        integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Projeto Netflix</title>
+
+</head>
+
+
+
+
+<body>
+
+    <ul class="topo">
+
+        <li>
+            <img class="imgtopo" src="Img/logo.png" alt="Netflix">
+        </li>
+
+        <li>
+            <img class="imgtopo" src="Img/avatar.png" alt="imagem-usuario">
+        </li>
+
+    </ul>
+
+    <div class="introducao">
+
+        <h1 class="titulo-introducao">Stranger Things</h1>
+        <p class="descricao-introducao">Quando um garoto desaparece, uma cidade inteira se envolve em uma busca
+            frenética que revela um mistério
+            envolvendo experimentos secretos, forças sobrenaturais e uma garotinha muito estranha.</p>
+        <a class="assistir">Assistir Agora</a>
+        <a class="info">Mais Informações</a>
+
+    </div>
+
+    <audio class="audio" src="Áudio/tudum-netflix-sound.mp3"></audio>
+    <video class="video" src="Vídeo/stranger-things.mp4" autoplay muted loop></video>
+
+
+    <div id="carouselExampleControls" class="carousel slide" data-ride="carousel">
+
+        <h1 class="titulo-carrosel">Principais Séries e Filmes</h1>
+
+        <div class="carousel-inner">
+
+            <div class="carousel-item active">
+
+                <img src="Img/chokehold.jpg" class="imagem-carrosel">
+                <img src="Img/f1.jpg" class="imagem-carrosel">
+                <img src="Img/hunter.jpg" class="imagem-carrosel">
+                <img src="Img/jaula.jpg" class="imagem-carrosel">
+
+            </div>
+
+            <div class="carousel-item">
+
+                <img src="Img/lift.jpg" class="imagem-carrosel">
+                <img src="Img/moonfall.jpg" class="imagem-carrosel">
+                <img src="Img/abyss.jpg" class="imagem-carrosel">
+                <img src="Img/equalizer.jpg" class="imagem-carrosel">
+
+            </div>
+
+        </div>
+
+        <a class="carousel-control-prev" href="#carouselExampleControls" role="button" data-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="sr-only">Anterior</span>
+        </a>
+
+        <a class="carousel-control-next" href="#carouselExampleControls" role="button" data-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="sr-only">Próximo</span>
+        </a>
+    </div>
+
+    <div class="modal">
+
+        <div class="modal-conteudo">
+            <h2 class="titulo-modal"><strong>Stranger Things</strong></h2>
+            <p class="descricao-modal">Quando um garoto desaparece, uma cidade inteira se envolve em uma busca
+                frenética que revela um mistério
+                envolvendo experimentos secretos, forças sobrenaturais e uma garotinha muito estranha.</p>
+            <p class="descricao-modal">Elenco: <strong>Winona Ryder, David Harbour, Finn Wolfhard</strong></p>
+            <p class="descricao-modal">Gênero: <strong>Ficção Científica, Drama, Suspense</strong></p>
+            <p class="descricao-modal">Classificação: <strong>16+</strong></p>
+            <p class="descricao-modal">Temporadas: <strong>4</strong></p>
+            <p class="descricao-modal">Ano de lançamento: <strong>2016</strong></p>
+            <p class="descricao-modal">Direção: <strong>Irmãos Duffer</strong></p>
+            <p class="descricao-modal">Avaliação: <strong>★ 4.5/5</strong></p>
+            <p class="descricao-modal">Idioma: <strong>Português, Inglês</strong></p>
+            <p class="descricao-modal">Legendas: <strong>Português, Inglês, Espanhol</strong></p>
+            <p class="descricao-modal">Disponível em: <strong>HD, 4K</strong></p>
+
+        </div>
+
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
+        integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
+        crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"
+        integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49"
+        crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js"
+        integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy"
+        crossorigin="anonymous"></script>
+
+    <button class="botao-som">🔊</button>
+
+</body>
+<script src="script.js"></script>
+
+</html>
